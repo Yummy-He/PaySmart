@@ -4,8 +4,8 @@
  * 中间价单位：人民币 / 1 外币。
  */
 window.FX_HISTORICAL_RATES = {
-  "fetchedAt": "2026-12-19T17:44:30.006Z",
-  "asOfLabel": "2026年12月20日 01:44",
+  "fetchedAt": "2026-12-19T22:23:49.277Z",
+  "asOfLabel": "2026年12月20日 06:23",
   "sources": [
     {
       "name": "中国银行外汇牌价",
@@ -60,7 +60,7 @@ window.FX_HISTORICAL_RATES = {
     "boc": {
       "label": "中国银行",
       "short": "中行",
-      "updated": "00:00",
+      "updated": "05:30",
       "rates": {
         "AUD": {
           "buy": 4.3192,
@@ -186,7 +186,7 @@ window.FX_HISTORICAL_RATES = {
     "cmb": {
       "label": "招商银行",
       "short": "招行",
-      "updated": "01:44",
+      "updated": "06:23",
       "rates": {
         "HKD": {
           "buy": 0.85399,
@@ -256,7 +256,7 @@ window.FX_HISTORICAL_RATES = {
     "citic": {
       "label": "中信银行",
       "short": "中信",
-      "updated": "2026年12月20日 00:00:09",
+      "updated": "2026年12月20日 03:00:05",
       "rates": {
         "USD": {
           "buy": 6.6915,
@@ -315,7 +315,7 @@ window.FX_HISTORICAL_RATES = {
     "abc": {
       "label": "中国农业银行",
       "short": "农行",
-      "updated": "2026-12-20 01:44:05",
+      "updated": "2026-12-20 06:23:37",
       "rates": {
         "GBP": {
           "buy": 8.53332,
