@@ -4,8 +4,8 @@
  * 中间价单位：人民币 / 1 外币。
  */
 window.FX_HISTORICAL_RATES = {
-  "fetchedAt": "2026-12-27T01:44:28.498Z",
-  "asOfLabel": "2026年12月27日 09:44",
+  "fetchedAt": "2026-12-27T11:18:46.930Z",
+  "asOfLabel": "2026年12月27日 19:18",
   "sources": [
     {
       "name": "中国银行外汇牌价",
@@ -60,7 +60,7 @@ window.FX_HISTORICAL_RATES = {
     "boc": {
       "label": "中国银行",
       "short": "中行",
-      "updated": "05:30",
+      "updated": "10:30",
       "rates": {
         "AUD": {
           "buy": 4.3462,
@@ -186,7 +186,7 @@ window.FX_HISTORICAL_RATES = {
     "cmb": {
       "label": "招商银行",
       "short": "招行",
-      "updated": "09:44",
+      "updated": "19:18",
       "rates": {
         "HKD": {
           "buy": 0.85089,
@@ -234,24 +234,7 @@ window.FX_HISTORICAL_RATES = {
       "label": "交通银行",
       "short": "交行",
       "updated": "",
-      "rates": {
-        "USD": {
-          "buy": 6.6688,
-          "sell": 6.6974
-        },
-        "EUR": {
-          "buy": 7.1236,
-          "sell": 7.1779
-        },
-        "GBP": {
-          "buy": 8.5217,
-          "sell": 8.5866
-        },
-        "AUD": {
-          "buy": 4.3431,
-          "sell": 4.3761
-        }
-      }
+      "rates": {}
     },
     "citic": {
       "label": "中信银行",
@@ -262,7 +245,7 @@ window.FX_HISTORICAL_RATES = {
     "abc": {
       "label": "中国农业银行",
       "short": "农行",
-      "updated": "2026-12-27 09:44:14",
+      "updated": "2026-12-27 19:18:17",
       "rates": {
         "GBP": {
           "buy": 8.52397,
