@@ -4,8 +4,8 @@
  * 中间价单位：人民币 / 1 外币。
  */
 window.FX_RATES = {
-  "fetchedAt": "2027-01-01T13:01:02.432Z",
-  "asOfLabel": "2027年1月1日 21:01",
+  "fetchedAt": "2027-01-01T20:57:36.538Z",
+  "asOfLabel": "2027年1月2日 04:57",
   "sources": [
     {
       "name": "中国银行外汇牌价",
@@ -60,7 +60,7 @@ window.FX_RATES = {
     "boc": {
       "label": "中国银行",
       "short": "中行",
-      "updated": "10:30",
+      "updated": "00:00",
       "rates": {
         "AUD": {
           "buy": 4.2996,
@@ -186,7 +186,7 @@ window.FX_RATES = {
     "cmb": {
       "label": "招商银行",
       "short": "招行",
-      "updated": "21:00",
+      "updated": "04:56",
       "rates": {
         "HKD": {
           "buy": 0.8483,
@@ -256,7 +256,7 @@ window.FX_RATES = {
     "citic": {
       "label": "中信银行",
       "short": "中信",
-      "updated": "2027年01月01日 15:45:26",
+      "updated": "2027年01月02日 03:00:02",
       "rates": {
         "USD": {
           "buy": 6.6523,
@@ -288,11 +288,11 @@ window.FX_RATES = {
         },
         "NZD": {
           "buy": 3.5244999999999997,
-          "sell": 3.5649
+          "sell": 3.5643000000000002
         },
         "AUD": {
-          "buy": 4.2959,
-          "sell": 4.3393
+          "buy": 4.2833,
+          "sell": 4.3533
         },
         "SGD": {
           "buy": 5.0842,
@@ -315,7 +315,7 @@ window.FX_RATES = {
     "abc": {
       "label": "中国农业银行",
       "short": "农行",
-      "updated": "2027-01-01 21:00:04",
+      "updated": "2027-01-02 04:56:07",
       "rates": {
         "GBP": {
           "buy": 8.41932,
@@ -493,19 +493,19 @@ window.FX_RATES = {
           "MOP": "2027-12-31"
         },
         "usd": {
-          "EUR": "2026-12-31",
-          "GBP": "2026-12-31",
-          "JPY": "2026-12-31",
-          "HKD": "2026-12-31",
-          "SGD": "2026-12-31",
-          "AUD": "2026-12-31",
-          "CAD": "2026-12-31",
-          "CHF": "2026-12-31",
-          "KRW": "2026-12-31",
-          "THB": "2026-12-31",
-          "MYR": "2026-12-31",
-          "NZD": "2026-12-31",
-          "MOP": "2026-12-31"
+          "EUR": "2027-01-02",
+          "GBP": "2027-01-02",
+          "JPY": "2027-01-02",
+          "HKD": "2027-01-02",
+          "SGD": "2027-01-02",
+          "AUD": "2027-01-02",
+          "CAD": "2027-01-02",
+          "CHF": "2027-01-02",
+          "KRW": "2027-01-02",
+          "THB": "2027-01-02",
+          "MYR": "2027-01-02",
+          "NZD": "2027-01-02",
+          "MOP": "2027-01-02"
         }
       },
       "updated": "2027-12-31",
@@ -531,23 +531,23 @@ window.FX_RATES = {
       },
       "pairDates": {
         "cny": {
-          "USD": "2027-01-01",
-          "EUR": "2027-01-01",
-          "GBP": "2027-01-01",
-          "JPY": "2027-01-01",
-          "HKD": "2027-01-01",
-          "SGD": "2027-01-01",
-          "AUD": "2027-01-01",
-          "CAD": "2027-01-01",
-          "CHF": "2027-01-01",
-          "KRW": "2027-01-01",
-          "THB": "2027-01-01",
-          "MYR": "2027-01-01",
-          "NZD": "2027-01-01",
-          "MOP": "2027-01-01"
+          "USD": "2027-01-02",
+          "EUR": "2027-01-02",
+          "GBP": "2027-01-02",
+          "JPY": "2027-01-02",
+          "HKD": "2027-01-02",
+          "SGD": "2027-01-02",
+          "AUD": "2027-01-02",
+          "CAD": "2027-01-02",
+          "CHF": "2027-01-02",
+          "KRW": "2027-01-02",
+          "THB": "2027-01-02",
+          "MYR": "2027-01-02",
+          "NZD": "2027-01-02",
+          "MOP": "2027-01-02"
         }
       },
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "sourceUrl": "https://www.kylc.com/upcurrency.html"
     }
   },
@@ -565,6 +565,20 @@ window.FX_RATES = {
     "visa/cny/THB",
     "visa/cny/MYR",
     "visa/cny/NZD",
-    "visa/cny/MOP"
+    "visa/cny/MOP",
+    "mastercard/cny/USD",
+    "mastercard/cny/EUR",
+    "mastercard/cny/GBP",
+    "mastercard/cny/JPY",
+    "mastercard/cny/HKD",
+    "mastercard/cny/SGD",
+    "mastercard/cny/AUD",
+    "mastercard/cny/CAD",
+    "mastercard/cny/CHF",
+    "mastercard/cny/KRW",
+    "mastercard/cny/THB",
+    "mastercard/cny/MYR",
+    "mastercard/cny/NZD",
+    "mastercard/cny/MOP"
   ]
 };
